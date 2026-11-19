@@ -23,6 +23,13 @@ GRID_REGISTRY = MappingProxyType({
         "Wres": 200_000.0,
         "shape": (46, 46),
     }),
+    "image_apex_130km_184x184_50km_v1": MappingProxyType({
+        "L": 50_000_000.0,
+        "W": 50_000_000.0,
+        "Lres": 50_000.0,
+        "Wres": 50_000.0,
+        "shape": (184, 184),
+    }),
 })
 
 

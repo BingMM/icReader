@@ -193,6 +193,14 @@ def write_grid(nc):
     return grid
 
 
+def test_grid_registry_includes_50_km_precipitation_grid():
+    contract = GRID_REGISTRY["image_apex_130km_184x184_50km_v1"]
+
+    assert contract["shape"] == (184, 184)
+    assert contract["Lres"] == 50_000.0
+    assert contract["Wres"] == 50_000.0
+
+
 def write_product(filename, product_type, representation, schema, reader_class):
     """Write a small complete product for dispatch and access tests."""
 
